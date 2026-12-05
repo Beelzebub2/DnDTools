@@ -2,10 +2,10 @@
   "version": 2,
   "source": "darkerdb-v2",
   "api_version": "2026-08-03",
-  "generated_at": "2026-12-04T11:42:39.097768Z",
-  "timestamp": 1796384559.097768,
-  "build": "0.18.161.10817",
-  "patch": 144,
+  "generated_at": "2026-12-05T04:46:45.816527Z",
+  "timestamp": 1796446005.816527,
+  "build": "0.18.162.11076-loc-2026120408",
+  "patch": 145,
   "quests": [
     {
       "id": "Alchemist_01",
@@ -12723,7 +12723,7 @@
     {
       "id": "Huntress_Weekly_04",
       "source_id": "id.quest.huntress_weekly_04",
-      "title": "Weekly - Weekly - Golem of the Ruins",
+      "title": "Weekly - Golem of the Ruins",
       "chapter": "What Matters Most",
       "chapter_id": "TavernMaster_Tuto_03",
       "prerequisite": "TavernMaster_Tuto_03",
