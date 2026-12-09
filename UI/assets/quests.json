@@ -2,8 +2,8 @@
   "version": 2,
   "source": "darkerdb-v2",
   "api_version": "2026-08-03",
-  "generated_at": "2026-12-08T08:42:33.974590Z",
-  "timestamp": 1796719353.97459,
+  "generated_at": "2026-12-09T08:01:48.158147Z",
+  "timestamp": 1796803308.158147,
   "build": "0.18.162.11076-loc-2026120408",
   "patch": 145,
   "quests": [
@@ -10305,8 +10305,8 @@
           "type": "Kill",
           "count": 1,
           "monster": "Frost Skeleton Crossbowman",
-          "icon": "4ed13cd5f02145751873bf979f3bc04ca82449f5cb8c67f03420fee1f1a18d7a",
-          "icon_url": "https://cdn.darkerdb.com/codex/4ed13cd5f02145751873bf979f3bc04ca82449f5cb8c67f03420fee1f1a18d7a"
+          "icon": "1b1d53ecc0c2d0be47326f9f765173abca5afe2ee8a4269f68010251c6d7aea5",
+          "icon_url": "https://cdn.darkerdb.com/codex/1b1d53ecc0c2d0be47326f9f765173abca5afe2ee8a4269f68010251c6d7aea5"
         }
       ],
       "rewards": [
@@ -13382,8 +13382,8 @@
           "type": "Kill",
           "count": 1,
           "monster": "Yeti",
-          "icon": "a7868693886974cd2fe2a05e4848c3c543391e1bc593362cbaca4f8a11b5a14e",
-          "icon_url": "https://cdn.darkerdb.com/codex/a7868693886974cd2fe2a05e4848c3c543391e1bc593362cbaca4f8a11b5a14e"
+          "icon": "257b0c19a5965e42a8b055d595a6ad7572fb5e3c7e3178acd2370e5df8d48a86",
+          "icon_url": "https://cdn.darkerdb.com/codex/257b0c19a5965e42a8b055d595a6ad7572fb5e3c7e3178acd2370e5df8d48a86"
         }
       ],
       "rewards": [
@@ -13575,8 +13575,8 @@
           "type": "Kill",
           "count": 1,
           "monster": "Frost Giant Shielder",
-          "icon": "a76c204844fea60ddfaf0a053f9ddcb41e3ec9dea0e869e6ab02300073a559ed",
-          "icon_url": "https://cdn.darkerdb.com/codex/a76c204844fea60ddfaf0a053f9ddcb41e3ec9dea0e869e6ab02300073a559ed"
+          "icon": "260f9cceb1f0263baa33706233865b01e67c791b8804be0103dc327e6d7738f5",
+          "icon_url": "https://cdn.darkerdb.com/codex/260f9cceb1f0263baa33706233865b01e67c791b8804be0103dc327e6d7738f5"
         }
       ],
       "rewards": [
@@ -22094,8 +22094,8 @@
           "type": "Kill",
           "count": 3,
           "monster": "Frost Skeleton Crossbowman",
-          "icon": "4ed13cd5f02145751873bf979f3bc04ca82449f5cb8c67f03420fee1f1a18d7a",
-          "icon_url": "https://cdn.darkerdb.com/codex/4ed13cd5f02145751873bf979f3bc04ca82449f5cb8c67f03420fee1f1a18d7a"
+          "icon": "1b1d53ecc0c2d0be47326f9f765173abca5afe2ee8a4269f68010251c6d7aea5",
+          "icon_url": "https://cdn.darkerdb.com/codex/1b1d53ecc0c2d0be47326f9f765173abca5afe2ee8a4269f68010251c6d7aea5"
         },
         {
           "type": "Kill",
@@ -24366,8 +24366,8 @@
           "type": "Kill",
           "count": 1,
           "monster": "Yeti",
-          "icon": "a7868693886974cd2fe2a05e4848c3c543391e1bc593362cbaca4f8a11b5a14e",
-          "icon_url": "https://cdn.darkerdb.com/codex/a7868693886974cd2fe2a05e4848c3c543391e1bc593362cbaca4f8a11b5a14e"
+          "icon": "257b0c19a5965e42a8b055d595a6ad7572fb5e3c7e3178acd2370e5df8d48a86",
+          "icon_url": "https://cdn.darkerdb.com/codex/257b0c19a5965e42a8b055d595a6ad7572fb5e3c7e3178acd2370e5df8d48a86"
         }
       ],
       "rewards": [
@@ -26008,8 +26008,8 @@
           "type": "Kill",
           "count": 1,
           "monster": "Yeti",
-          "icon": "a7868693886974cd2fe2a05e4848c3c543391e1bc593362cbaca4f8a11b5a14e",
-          "icon_url": "https://cdn.darkerdb.com/codex/a7868693886974cd2fe2a05e4848c3c543391e1bc593362cbaca4f8a11b5a14e"
+          "icon": "257b0c19a5965e42a8b055d595a6ad7572fb5e3c7e3178acd2370e5df8d48a86",
+          "icon_url": "https://cdn.darkerdb.com/codex/257b0c19a5965e42a8b055d595a6ad7572fb5e3c7e3178acd2370e5df8d48a86"
         },
         {
           "type": "Kill",
