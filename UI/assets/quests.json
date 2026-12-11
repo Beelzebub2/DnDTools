@@ -2,8 +2,8 @@
   "version": 2,
   "source": "darkerdb-v2",
   "api_version": "2026-08-03",
-  "generated_at": "2026-12-10T11:37:00.374020Z",
-  "timestamp": 1796902620.37402,
+  "generated_at": "2026-12-11T12:22:04.347790Z",
+  "timestamp": 1796991724.34779,
   "build": "0.18.162.11076-loc-2026120408",
   "patch": 145,
   "quests": [
@@ -13382,8 +13382,8 @@
           "type": "Kill",
           "count": 1,
           "monster": "Yeti",
-          "icon": "257b0c19a5965e42a8b055d595a6ad7572fb5e3c7e3178acd2370e5df8d48a86",
-          "icon_url": "https://cdn.darkerdb.com/codex/257b0c19a5965e42a8b055d595a6ad7572fb5e3c7e3178acd2370e5df8d48a86"
+          "icon": "a7868693886974cd2fe2a05e4848c3c543391e1bc593362cbaca4f8a11b5a14e",
+          "icon_url": "https://cdn.darkerdb.com/codex/a7868693886974cd2fe2a05e4848c3c543391e1bc593362cbaca4f8a11b5a14e"
         }
       ],
       "rewards": [
@@ -24366,8 +24366,8 @@
           "type": "Kill",
           "count": 1,
           "monster": "Yeti",
-          "icon": "257b0c19a5965e42a8b055d595a6ad7572fb5e3c7e3178acd2370e5df8d48a86",
-          "icon_url": "https://cdn.darkerdb.com/codex/257b0c19a5965e42a8b055d595a6ad7572fb5e3c7e3178acd2370e5df8d48a86"
+          "icon": "a7868693886974cd2fe2a05e4848c3c543391e1bc593362cbaca4f8a11b5a14e",
+          "icon_url": "https://cdn.darkerdb.com/codex/a7868693886974cd2fe2a05e4848c3c543391e1bc593362cbaca4f8a11b5a14e"
         }
       ],
       "rewards": [
@@ -26008,8 +26008,8 @@
           "type": "Kill",
           "count": 1,
           "monster": "Yeti",
-          "icon": "257b0c19a5965e42a8b055d595a6ad7572fb5e3c7e3178acd2370e5df8d48a86",
-          "icon_url": "https://cdn.darkerdb.com/codex/257b0c19a5965e42a8b055d595a6ad7572fb5e3c7e3178acd2370e5df8d48a86"
+          "icon": "a7868693886974cd2fe2a05e4848c3c543391e1bc593362cbaca4f8a11b5a14e",
+          "icon_url": "https://cdn.darkerdb.com/codex/a7868693886974cd2fe2a05e4848c3c543391e1bc593362cbaca4f8a11b5a14e"
         },
         {
           "type": "Kill",
