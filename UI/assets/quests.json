@@ -2,10 +2,10 @@
   "version": 2,
   "source": "darkerdb-v2",
   "api_version": "2026-08-03",
-  "generated_at": "2026-12-17T03:34:56.881029Z",
-  "timestamp": 1797478496.881029,
+  "generated_at": "2026-12-18T02:49:22.438299Z",
+  "timestamp": 1797562162.438299,
   "build": "0.18.162.11076-loc-2026120408",
-  "patch": 145,
+  "patch": 146,
   "quests": [
     {
       "id": "Alchemist_01",
