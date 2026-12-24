@@ -2,9 +2,9 @@
   "version": 2,
   "source": "darkerdb-v2",
   "api_version": "2026-08-03",
-  "generated_at": "2026-12-23T03:42:57.312405Z",
-  "timestamp": 1797997377.312405,
-  "build": "0.18.162.11076-loc-2026120408",
+  "generated_at": "2026-12-24T03:45:47.698266Z",
+  "timestamp": 1798083947.698266,
+  "build": "0.18.163.11282-loc-2026121710",
   "patch": 146,
   "quests": [
     {
@@ -19019,8 +19019,8 @@
           "type": "Kill",
           "count": 3,
           "monster": "Pirate Bowman",
-          "icon": "68d396672f8f0bc2a966de907d1676b3566e35e438371cce4aa79874863348da",
-          "icon_url": "https://cdn.darkerdb.com/codex/68d396672f8f0bc2a966de907d1676b3566e35e438371cce4aa79874863348da"
+          "icon": "8183ec606d2408bd3dbb4486c2fe350bf20e2b4f83c82b790aecf8f67e4077c1",
+          "icon_url": "https://cdn.darkerdb.com/codex/8183ec606d2408bd3dbb4486c2fe350bf20e2b4f83c82b790aecf8f67e4077c1"
         }
       ],
       "rewards": [
@@ -19572,8 +19572,8 @@
           "type": "Kill",
           "count": 7,
           "monster": "Pirate Bowman",
-          "icon": "68d396672f8f0bc2a966de907d1676b3566e35e438371cce4aa79874863348da",
-          "icon_url": "https://cdn.darkerdb.com/codex/68d396672f8f0bc2a966de907d1676b3566e35e438371cce4aa79874863348da"
+          "icon": "8183ec606d2408bd3dbb4486c2fe350bf20e2b4f83c82b790aecf8f67e4077c1",
+          "icon_url": "https://cdn.darkerdb.com/codex/8183ec606d2408bd3dbb4486c2fe350bf20e2b4f83c82b790aecf8f67e4077c1"
         },
         {
           "type": "Kill",
@@ -19674,35 +19674,25 @@
     {
       "id": "Nicholas_01",
       "source_id": "id.quest.nicholas_01",
-      "title": "A Crimson Holiday",
+      "title": "Footprints in the Snow",
       "chapter": null,
       "chapter_id": null,
       "prerequisite": null,
       "dungeons": [
-        "Ice Cavern"
+        "Goblin"
       ],
       "merchant": "Nicholas",
-      "text": "Ho ho ho! Normally, it's coal for the naughty, but you, my friend, have a different approach! The realm's naughty seem to need a touch of holiday spirit. A bit of a tussle, a friendly battle perhaps will change their act and get them on my good list!",
+      "text": "Ho ho ho! It's been a while. I hear Krampus kept you quite busy last winter. It's good to keep moving in this cold weather. As luck would have it, I know just the thing to warm you up. The goblins seem bored with the long winter and have been getting into mischief. They're good at heart, though, so go have some fun with them. And don't forget to return safe and sound!",
       "completion_text": null,
       "objectives": [
         {
           "type": "Kill",
           "count": 5,
-          "monster": "Frost Skeleton Archer",
-          "icon": "46770eafbac8fd6f8e33de72644e8ecec65dc145a8350888046674f06fb3802f",
-          "icon_url": "https://cdn.darkerdb.com/codex/46770eafbac8fd6f8e33de72644e8ecec65dc145a8350888046674f06fb3802f"
+          "monster": "Id.character.beast Goblin"
         },
         {
-          "type": "Kill",
-          "count": 5,
-          "monster": "Frost Wolf",
-          "icon": "15c6acacd8ec63ac03106ae9dde274d6b178972898e8fb59fa049dda48f5eeae",
-          "icon_url": "https://cdn.darkerdb.com/codex/15c6acacd8ec63ac03106ae9dde274d6b178972898e8fb59fa049dda48f5eeae"
-        },
-        {
-          "type": "Kill",
-          "count": 5,
-          "monster": "Ice Harpy"
+          "type": "Survive",
+          "count": 1
         }
       ],
       "rewards": [
@@ -19716,21 +19706,21 @@
         {
           "type": "Item",
           "count": 9,
-          "item_id": "HealingPotion_3001",
+          "item_id": "HealingPotion_4001",
           "icon": "e023c8c05122a36ce1655412e80ca2c9f2d225340178f03aa778b89f22480c06",
           "icon_url": "https://cdn.darkerdb.com/codex/e023c8c05122a36ce1655412e80ca2c9f2d225340178f03aa778b89f22480c06"
         },
         {
           "type": "Item",
           "count": 9,
-          "item_id": "ProtectionPotion_3001",
+          "item_id": "ProtectionPotion_4001",
           "icon": "4357d6b265cbaede2a59fc94258dcb332e78e5eb3ecbdcf81fb8745322e66c56",
           "icon_url": "https://cdn.darkerdb.com/codex/4357d6b265cbaede2a59fc94258dcb332e78e5eb3ecbdcf81fb8745322e66c56"
         },
         {
           "type": "Item",
           "count": 9,
-          "item_id": "InvisibilityPotion_3001",
+          "item_id": "InvisibilityPotion_4001",
           "icon": "ec6779e44871c7215d9bcdc500b36663c8636a4a770f29474141316a9c9b39c8",
           "icon_url": "https://cdn.darkerdb.com/codex/ec6779e44871c7215d9bcdc500b36663c8636a4a770f29474141316a9c9b39c8"
         },
@@ -19755,47 +19745,50 @@
     {
       "id": "Nicholas_02",
       "source_id": "id.quest.nicholas_02",
-      "title": "Jolly Survivor",
-      "chapter": "A Crimson Holiday",
+      "title": "A Little Winter Warmth",
+      "chapter": "Footprints in the Snow",
       "chapter_id": "Nicholas_01",
       "prerequisite": "Nicholas_01",
       "dungeons": [
         "Ice Cavern"
       ],
       "merchant": "Nicholas",
-      "text": "Next up, we've got a real test of endurance. The dungeons around here are no joke, but I bet they're no match for your festive spirit. How about a merry jaunt through them? ",
+      "text": "Even the bitterest cold is easily forgotten when you're having fun together. I hear the kobolds in the Ice Cavern have been especially lively lately, as if they're delighted by the winter. Why not go and add to their merriment? Of course, nothing would make me happier than seeing you return safe and sound!",
       "completion_text": null,
       "objectives": [
         {
+          "type": "Kill",
+          "count": 5,
+          "monster": "Id.character.beast Kobold"
+        },
+        {
           "type": "Survive",
-          "count": 20
+          "count": 1
         }
       ],
       "rewards": [
         {
           "type": "Item",
-          "count": 75,
+          "count": 50,
           "item_id": "CandyCane",
           "icon": "aca08d946c40a3a086eeffb7bcd66ac1a552c626e41cc19529d22d0eea4fb679",
           "icon_url": "https://cdn.darkerdb.com/codex/aca08d946c40a3a086eeffb7bcd66ac1a552c626e41cc19529d22d0eea4fb679"
         },
         {
           "type": "Item",
-          "count": 1,
-          "item_id": "FoxPendant_5001",
-          "icon": "8a87f4dd17d39887c20689e3ce68ce5acc596ddca60bab0177be10b2869869ad",
-          "icon_url": "https://cdn.darkerdb.com/codex/8a87f4dd17d39887c20689e3ce68ce5acc596ddca60bab0177be10b2869869ad"
+          "count": 2,
+          "item_id": "GoldCoinPouch",
+          "icon": "bbf7df7c161f41c82680092e91a2e59542b0a81936c6410e4cf93da1fe1ec057",
+          "icon_url": "https://cdn.darkerdb.com/codex/bbf7df7c161f41c82680092e91a2e59542b0a81936c6410e4cf93da1fe1ec057"
         },
         {
           "type": "Item",
-          "count": 1,
-          "item_id": "RingOfCourage_5001",
-          "icon": "2c43eaa93662ba3ea4e2b3d69de2e28c4a5b5fd2673f0e85127399ab53de0dea",
-          "icon_url": "https://cdn.darkerdb.com/codex/2c43eaa93662ba3ea4e2b3d69de2e28c4a5b5fd2673f0e85127399ab53de0dea"
+          "count": 3,
+          "item_id": "LuckPotion_4001"
         },
         {
           "type": "Experience",
-          "count": 250
+          "count": 200
         },
         {
           "type": "Affinity",
@@ -19814,18 +19807,29 @@
     {
       "id": "Nicholas_03",
       "source_id": "id.quest.nicholas_03",
-      "title": "Gingerbread Stocking ",
-      "chapter": "Jolly Survivor",
+      "title": "The Joy of Sharing",
+      "chapter": "A Little Winter Warmth",
       "chapter_id": "Nicholas_02",
       "prerequisite": "Nicholas_02",
-      "dungeons": [],
+      "dungeons": [
+        "Crypts"
+      ],
       "merchant": "Nicholas",
-      "text": "Now, for a bit of holiday fun! I'm running short on gingerbread cookies – essential for the festive season you know. How about a merry scavenger hunt to gather some up? They're scattered all around, just waiting to be found!",
+      "text": "Ho ho! Now for the sweetest part! I'd like everyone to enjoy a gingerbread cookie this winter. But the skeletons in the Forgotten Castle were so well-behaved that I gave them far too many! Now I'm a little short on cookies for the other children. Would you bring back a few they can spare? It's fine if they're a little crumbled!",
       "completion_text": null,
       "objectives": [
         {
+          "type": "Kill",
+          "count": 5,
+          "monster": "Id.character.undead Skeleton"
+        },
+        {
+          "type": "Survive",
+          "count": 1
+        },
+        {
           "type": "Fetch",
-          "count": 100,
+          "count": 20,
           "item_id": "GingerbreadCookies",
           "icon": "a768f8c72fec4914557eaf3be309418fcfca914310566991e716a4a9bf23e307",
           "icon_url": "https://cdn.darkerdb.com/codex/a768f8c72fec4914557eaf3be309418fcfca914310566991e716a4a9bf23e307"
@@ -19834,7 +19838,7 @@
       "rewards": [
         {
           "type": "Item",
-          "count": 25,
+          "count": 75,
           "item_id": "CandyCane",
           "icon": "aca08d946c40a3a086eeffb7bcd66ac1a552c626e41cc19529d22d0eea4fb679",
           "icon_url": "https://cdn.darkerdb.com/codex/aca08d946c40a3a086eeffb7bcd66ac1a552c626e41cc19529d22d0eea4fb679"
@@ -19848,7 +19852,7 @@
         },
         {
           "type": "Experience",
-          "count": 250
+          "count": 300
         },
         {
           "type": "Affinity",
