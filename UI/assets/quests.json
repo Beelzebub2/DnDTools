@@ -2,8 +2,8 @@
   "version": 2,
   "source": "darkerdb-v2",
   "api_version": "2026-08-03",
-  "generated_at": "2026-12-24T03:45:47.698266Z",
-  "timestamp": 1798083947.698266,
+  "generated_at": "2026-12-25T03:28:42.749881Z",
+  "timestamp": 1798169322.749881,
   "build": "0.18.163.11282-loc-2026121710",
   "patch": 146,
   "quests": [
@@ -8192,8 +8192,8 @@
           "type": "Kill",
           "count": 1,
           "monster": "Skeleton Axeman",
-          "icon": "3a0a3855cf8f69513401ad5f4e50d4635655c321cbcddb3bef4ebaf22ecdd962",
-          "icon_url": "https://cdn.darkerdb.com/codex/3a0a3855cf8f69513401ad5f4e50d4635655c321cbcddb3bef4ebaf22ecdd962"
+          "icon": "b3c8a321ce0baf6eb7d2b77e4172223b4f7d364f96de45d77142fd27b582ae88",
+          "icon_url": "https://cdn.darkerdb.com/codex/b3c8a321ce0baf6eb7d2b77e4172223b4f7d364f96de45d77142fd27b582ae88"
         }
       ],
       "rewards": [
@@ -10305,8 +10305,8 @@
           "type": "Kill",
           "count": 1,
           "monster": "Frost Skeleton Crossbowman",
-          "icon": "1b1d53ecc0c2d0be47326f9f765173abca5afe2ee8a4269f68010251c6d7aea5",
-          "icon_url": "https://cdn.darkerdb.com/codex/1b1d53ecc0c2d0be47326f9f765173abca5afe2ee8a4269f68010251c6d7aea5"
+          "icon": "4ed13cd5f02145751873bf979f3bc04ca82449f5cb8c67f03420fee1f1a18d7a",
+          "icon_url": "https://cdn.darkerdb.com/codex/4ed13cd5f02145751873bf979f3bc04ca82449f5cb8c67f03420fee1f1a18d7a"
         }
       ],
       "rewards": [
@@ -13575,8 +13575,8 @@
           "type": "Kill",
           "count": 1,
           "monster": "Frost Giant Shielder",
-          "icon": "260f9cceb1f0263baa33706233865b01e67c791b8804be0103dc327e6d7738f5",
-          "icon_url": "https://cdn.darkerdb.com/codex/260f9cceb1f0263baa33706233865b01e67c791b8804be0103dc327e6d7738f5"
+          "icon": "63bce61f556395fab0c894d3fdad4bd28cec74cde9afb51a51268efda3b016b4",
+          "icon_url": "https://cdn.darkerdb.com/codex/63bce61f556395fab0c894d3fdad4bd28cec74cde9afb51a51268efda3b016b4"
         }
       ],
       "rewards": [
@@ -19181,8 +19181,8 @@
           "type": "Kill",
           "count": 5,
           "monster": "Tidewalker Slinger",
-          "icon": "0cd63368baf4e68fcde961852975aceb987d52a023a558f93b641ad038d90122",
-          "icon_url": "https://cdn.darkerdb.com/codex/0cd63368baf4e68fcde961852975aceb987d52a023a558f93b641ad038d90122"
+          "icon": "a7b791a802dca22d7966a78e020e488422ebc057ac800bd49bd0cd25543da3e1",
+          "icon_url": "https://cdn.darkerdb.com/codex/a7b791a802dca22d7966a78e020e488422ebc057ac800bd49bd0cd25543da3e1"
         },
         {
           "type": "Kill",
@@ -22098,8 +22098,8 @@
           "type": "Kill",
           "count": 3,
           "monster": "Frost Skeleton Crossbowman",
-          "icon": "1b1d53ecc0c2d0be47326f9f765173abca5afe2ee8a4269f68010251c6d7aea5",
-          "icon_url": "https://cdn.darkerdb.com/codex/1b1d53ecc0c2d0be47326f9f765173abca5afe2ee8a4269f68010251c6d7aea5"
+          "icon": "4ed13cd5f02145751873bf979f3bc04ca82449f5cb8c67f03420fee1f1a18d7a",
+          "icon_url": "https://cdn.darkerdb.com/codex/4ed13cd5f02145751873bf979f3bc04ca82449f5cb8c67f03420fee1f1a18d7a"
         },
         {
           "type": "Kill",
@@ -23044,8 +23044,8 @@
           "type": "Kill",
           "count": 3,
           "monster": "Skeleton Axeman",
-          "icon": "3a0a3855cf8f69513401ad5f4e50d4635655c321cbcddb3bef4ebaf22ecdd962",
-          "icon_url": "https://cdn.darkerdb.com/codex/3a0a3855cf8f69513401ad5f4e50d4635655c321cbcddb3bef4ebaf22ecdd962"
+          "icon": "b3c8a321ce0baf6eb7d2b77e4172223b4f7d364f96de45d77142fd27b582ae88",
+          "icon_url": "https://cdn.darkerdb.com/codex/b3c8a321ce0baf6eb7d2b77e4172223b4f7d364f96de45d77142fd27b582ae88"
         }
       ],
       "rewards": [
