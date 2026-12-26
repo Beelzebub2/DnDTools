@@ -2,8 +2,8 @@
   "version": 2,
   "source": "darkerdb-v2",
   "api_version": "2026-08-03",
-  "generated_at": "2026-12-25T03:28:42.749881Z",
-  "timestamp": 1798169322.749881,
+  "generated_at": "2026-12-26T03:27:53.122366Z",
+  "timestamp": 1798255673.122366,
   "build": "0.18.163.11282-loc-2026121710",
   "patch": 146,
   "quests": [
@@ -3683,7 +3683,9 @@
         {
           "type": "Use Item",
           "count": 2,
-          "item_id": "LuckPotionLarge"
+          "item_id": "LuckPotionLarge",
+          "icon": "f8fea9d7c1b3871659a4fa5a485e90f01c19f0d08efed9f27a70a3725ed9579c",
+          "icon_url": "https://cdn.darkerdb.com/codex/f8fea9d7c1b3871659a4fa5a485e90f01c19f0d08efed9f27a70a3725ed9579c"
         },
         {
           "type": "Fetch",
@@ -3797,7 +3799,9 @@
           "type": "Use Item",
           "count": 1,
           "item_id": "LuckPotionSmall",
-          "rarity": "Uncommon"
+          "rarity": "Uncommon",
+          "icon": "a853e84176ef52c8db7231f7e7cb43256cc4d23e06c25bc08f01d5b19da4ae5d",
+          "icon_url": "https://cdn.darkerdb.com/codex/a853e84176ef52c8db7231f7e7cb43256cc4d23e06c25bc08f01d5b19da4ae5d"
         }
       ],
       "rewards": [
@@ -12564,7 +12568,9 @@
         {
           "type": "Item",
           "count": 1,
-          "item_id": "GoldCoinChest"
+          "item_id": "GoldCoinChest",
+          "icon": "833b57ba8a38472cfa8c8bc40e9ebcde72a5614d88ade66c71bf6fe25cf52e85",
+          "icon_url": "https://cdn.darkerdb.com/codex/833b57ba8a38472cfa8c8bc40e9ebcde72a5614d88ade66c71bf6fe25cf52e85"
         }
       ],
       "order": 557,
@@ -16939,7 +16945,9 @@
         {
           "type": "Item",
           "count": 9,
-          "item_id": "LuckPotion_3001"
+          "item_id": "LuckPotion_3001",
+          "icon": "a853e84176ef52c8db7231f7e7cb43256cc4d23e06c25bc08f01d5b19da4ae5d",
+          "icon_url": "https://cdn.darkerdb.com/codex/a853e84176ef52c8db7231f7e7cb43256cc4d23e06c25bc08f01d5b19da4ae5d"
         }
       ],
       "order": 307,
@@ -17314,7 +17322,9 @@
         {
           "type": "Item",
           "count": 1,
-          "item_id": "GoldCoinChest"
+          "item_id": "GoldCoinChest",
+          "icon": "833b57ba8a38472cfa8c8bc40e9ebcde72a5614d88ade66c71bf6fe25cf52e85",
+          "icon_url": "https://cdn.darkerdb.com/codex/833b57ba8a38472cfa8c8bc40e9ebcde72a5614d88ade66c71bf6fe25cf52e85"
         },
         {
           "type": "Affinity",
@@ -17833,7 +17843,9 @@
           "type": "Fetch",
           "count": 1,
           "item_id": "TroubadourOutfit",
-          "rarity": "Rare"
+          "rarity": "Rare",
+          "icon": "0bd33e0e341caafb5c4ae81e83bc685b9961e6598747230ace5524b6fa0238d3",
+          "icon_url": "https://cdn.darkerdb.com/codex/0bd33e0e341caafb5c4ae81e83bc685b9961e6598747230ace5524b6fa0238d3"
         },
         {
           "type": "Fetch",
@@ -19390,7 +19402,9 @@
         {
           "type": "Fetch",
           "count": 1,
-          "item_id": "PearlShining"
+          "item_id": "PearlShining",
+          "icon": "d3799d942c4ebce3c4e4d18d61a14ae09892b61a6a2559382de44b9db965e297",
+          "icon_url": "https://cdn.darkerdb.com/codex/d3799d942c4ebce3c4e4d18d61a14ae09892b61a6a2559382de44b9db965e297"
         }
       ],
       "rewards": [
@@ -19784,7 +19798,9 @@
         {
           "type": "Item",
           "count": 3,
-          "item_id": "LuckPotion_4001"
+          "item_id": "LuckPotion_4001",
+          "icon": "f8fea9d7c1b3871659a4fa5a485e90f01c19f0d08efed9f27a70a3725ed9579c",
+          "icon_url": "https://cdn.darkerdb.com/codex/f8fea9d7c1b3871659a4fa5a485e90f01c19f0d08efed9f27a70a3725ed9579c"
         },
         {
           "type": "Experience",
@@ -25296,7 +25312,9 @@
         {
           "type": "Item",
           "count": 3,
-          "item_id": "LuckPotion_4001"
+          "item_id": "LuckPotion_4001",
+          "icon": "f8fea9d7c1b3871659a4fa5a485e90f01c19f0d08efed9f27a70a3725ed9579c",
+          "icon_url": "https://cdn.darkerdb.com/codex/f8fea9d7c1b3871659a4fa5a485e90f01c19f0d08efed9f27a70a3725ed9579c"
         },
         {
           "type": "Random",
@@ -27572,7 +27590,9 @@
         {
           "type": "Item",
           "count": 1,
-          "item_id": "LuckPotion_3001"
+          "item_id": "LuckPotion_3001",
+          "icon": "a853e84176ef52c8db7231f7e7cb43256cc4d23e06c25bc08f01d5b19da4ae5d",
+          "icon_url": "https://cdn.darkerdb.com/codex/a853e84176ef52c8db7231f7e7cb43256cc4d23e06c25bc08f01d5b19da4ae5d"
         },
         {
           "type": "Random",
