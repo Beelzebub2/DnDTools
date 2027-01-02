@@ -2,8 +2,8 @@
   "version": 2,
   "source": "darkerdb-v2",
   "api_version": "2026-08-03",
-  "generated_at": "2027-01-01T04:08:34.617916Z",
-  "timestamp": 1798776514.617916,
+  "generated_at": "2027-01-02T03:45:23.957631Z",
+  "timestamp": 1798861523.957631,
   "build": "0.18.163.11282-loc-2026121710",
   "patch": 146,
   "quests": [
@@ -10665,8 +10665,8 @@
           "type": "Kill",
           "count": 1,
           "monster": "Frost Skeleton Halberdier",
-          "icon": "1b1d53ecc0c2d0be47326f9f765173abca5afe2ee8a4269f68010251c6d7aea5",
-          "icon_url": "https://cdn.darkerdb.com/codex/1b1d53ecc0c2d0be47326f9f765173abca5afe2ee8a4269f68010251c6d7aea5"
+          "icon": "4ed13cd5f02145751873bf979f3bc04ca82449f5cb8c67f03420fee1f1a18d7a",
+          "icon_url": "https://cdn.darkerdb.com/codex/4ed13cd5f02145751873bf979f3bc04ca82449f5cb8c67f03420fee1f1a18d7a"
         }
       ],
       "rewards": [
@@ -13388,8 +13388,8 @@
           "type": "Kill",
           "count": 1,
           "monster": "Yeti",
-          "icon": "a7868693886974cd2fe2a05e4848c3c543391e1bc593362cbaca4f8a11b5a14e",
-          "icon_url": "https://cdn.darkerdb.com/codex/a7868693886974cd2fe2a05e4848c3c543391e1bc593362cbaca4f8a11b5a14e"
+          "icon": "257b0c19a5965e42a8b055d595a6ad7572fb5e3c7e3178acd2370e5df8d48a86",
+          "icon_url": "https://cdn.darkerdb.com/codex/257b0c19a5965e42a8b055d595a6ad7572fb5e3c7e3178acd2370e5df8d48a86"
         }
       ],
       "rewards": [
@@ -22128,8 +22128,8 @@
           "type": "Kill",
           "count": 7,
           "monster": "Frost Skeleton Halberdier",
-          "icon": "1b1d53ecc0c2d0be47326f9f765173abca5afe2ee8a4269f68010251c6d7aea5",
-          "icon_url": "https://cdn.darkerdb.com/codex/1b1d53ecc0c2d0be47326f9f765173abca5afe2ee8a4269f68010251c6d7aea5"
+          "icon": "4ed13cd5f02145751873bf979f3bc04ca82449f5cb8c67f03420fee1f1a18d7a",
+          "icon_url": "https://cdn.darkerdb.com/codex/4ed13cd5f02145751873bf979f3bc04ca82449f5cb8c67f03420fee1f1a18d7a"
         }
       ],
       "rewards": [
@@ -24386,8 +24386,8 @@
           "type": "Kill",
           "count": 1,
           "monster": "Yeti",
-          "icon": "a7868693886974cd2fe2a05e4848c3c543391e1bc593362cbaca4f8a11b5a14e",
-          "icon_url": "https://cdn.darkerdb.com/codex/a7868693886974cd2fe2a05e4848c3c543391e1bc593362cbaca4f8a11b5a14e"
+          "icon": "257b0c19a5965e42a8b055d595a6ad7572fb5e3c7e3178acd2370e5df8d48a86",
+          "icon_url": "https://cdn.darkerdb.com/codex/257b0c19a5965e42a8b055d595a6ad7572fb5e3c7e3178acd2370e5df8d48a86"
         }
       ],
       "rewards": [
@@ -26030,8 +26030,8 @@
           "type": "Kill",
           "count": 1,
           "monster": "Yeti",
-          "icon": "a7868693886974cd2fe2a05e4848c3c543391e1bc593362cbaca4f8a11b5a14e",
-          "icon_url": "https://cdn.darkerdb.com/codex/a7868693886974cd2fe2a05e4848c3c543391e1bc593362cbaca4f8a11b5a14e"
+          "icon": "257b0c19a5965e42a8b055d595a6ad7572fb5e3c7e3178acd2370e5df8d48a86",
+          "icon_url": "https://cdn.darkerdb.com/codex/257b0c19a5965e42a8b055d595a6ad7572fb5e3c7e3178acd2370e5df8d48a86"
         },
         {
           "type": "Kill",
